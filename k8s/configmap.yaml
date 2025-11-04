@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: production
+data:
+  # Application configuration
+  ENVIRONMENT: "production"
+  HOST: "0.0.0.0"
+  PORT: "8080"
+  
+  # Redis configuration
+  REDIS_HOST: "redis-service.production.svc.cluster.local"
+  REDIS_PORT: "6379"
+  REDIS_DB: "0"

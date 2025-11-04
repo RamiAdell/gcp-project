@@ -1,0 +1,58 @@
+# Terraform state files
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Terraform variable files
+*.tfvars
+*.tfvars.json
+!terraform.tfvars.example
+
+# Terraform directory
+.terraform/
+.terraform.lock.hcl
+
+# Service account keys (NEVER commit these!)
+*-key.json
+*.json
+!package.json
+!tsconfig.json
+
+# Ignore override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI configuration files
+.terraformrc
+terraform.rc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Kubernetes secrets
+secrets/
+*.secret.yaml
+
+# Docker
+.dockerignore
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local

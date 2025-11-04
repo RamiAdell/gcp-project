@@ -1,0 +1,5 @@
+# Copy this file to terraform.tfvars and update with your values
+# terraform.tfvars is gitignored for security
+
+project_id = "prefab-research-475011-g4"
+region     = "us-central1"

@@ -1,0 +1,38 @@
+---
+# Redis Service (ClusterIP - internal only)
+apiVersion: v1
+kind: Service
+metadata:
+  name: redis-service
+  namespace: production
+  labels:
+    app: redis
+spec:
+  type: ClusterIP
+  selector:
+    app: redis
+  ports:
+    - protocol: TCP
+      port: 6379
+      targetPort: 6379
+      name: redis
+
+---
+# Application Service (LoadBalancer - public access)
+apiVersion: v1
+kind: Service
+metadata:
+  name: codemaster-service
+  namespace: production
+  labels:
+    app: codemaster-app
+spec:
+  type: LoadBalancer
+  selector:
+    app: codemaster-app
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 8080
+      name: http
+  sessionAffinity: None
